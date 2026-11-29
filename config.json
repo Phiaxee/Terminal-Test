@@ -1,0 +1,70 @@
+{
+  "port": 8765,
+  "quote_refresh_seconds": 5,
+  "sec_user_agent": "Pusula Terminal kisisel-kullanim@example.com",
+
+  "tape": ["^GSPC", "^IXIC", "^DJI", "^VIX", "^STOXX50E", "^GDAXI", "^FTSE", "XU100.IS", "^N225", "^HSI", "000001.SS", "DX-Y.NYB", "EURUSD=X", "USDTRY=X", "GC=F", "BZ=F", "^TNX", "BTC-USD"],
+
+  "boards": {
+    "WEI": {
+      "title": "Dünya Endeksleri",
+      "groups": [
+        {"name": "Amerika", "symbols": [["^GSPC", "S&P 500"], ["^DJI", "Dow Jones"], ["^IXIC", "Nasdaq Bileşik"], ["^NDX", "Nasdaq 100"], ["^RUT", "Russell 2000"], ["^GSPTSE", "S&P/TSX (Kanada)"], ["^BVSP", "Bovespa (Brezilya)"], ["^MXX", "IPC (Meksika)"], ["^MERV", "Merval (Arjantin)"]]},
+        {"name": "Avrupa, Orta Doğu, Afrika", "symbols": [["^STOXX50E", "Euro Stoxx 50"], ["^GDAXI", "DAX"], ["^FTSE", "FTSE 100"], ["^FCHI", "CAC 40"], ["FTSEMIB.MI", "FTSE MIB"], ["^IBEX", "IBEX 35"], ["^AEX", "AEX"], ["^SSMI", "SMI"], ["XU100.IS", "BIST 100"], ["XU030.IS", "BIST 30"], ["TA35.TA", "TA-35 (İsrail)"], ["^J203.JO", "JSE All Share"]]},
+        {"name": "Asya / Pasifik", "symbols": [["^N225", "Nikkei 225"], ["^HSI", "Hang Seng"], ["000001.SS", "Şanghay Bileşik"], ["399001.SZ", "Shenzhen Bileşen"], ["^KS11", "KOSPI"], ["^TWII", "TAIEX"], ["^AXJO", "S&P/ASX 200"], ["^BSESN", "Sensex"], ["^NSEI", "Nifty 50"], ["^STI", "Straits Times"], ["^JKSE", "Jakarta Bileşik"]]}
+      ]
+    },
+    "GLCO": {
+      "title": "Emtialar ve Vadeli İşlemler",
+      "groups": [
+        {"name": "Enerji", "symbols": [["CL=F", "WTI Ham Petrol"], ["BZ=F", "Brent Petrol"], ["NG=F", "Doğal Gaz (Henry Hub)"], ["RB=F", "Benzin RBOB"], ["HO=F", "Isınma Yakıtı"]]},
+        {"name": "Metaller", "symbols": [["GC=F", "Altın"], ["SI=F", "Gümüş"], ["PL=F", "Platin"], ["PA=F", "Paladyum"], ["HG=F", "Bakır"]]},
+        {"name": "Tarım ve Hayvancılık", "symbols": [["ZC=F", "Mısır"], ["ZW=F", "Buğday"], ["ZS=F", "Soya"], ["KC=F", "Kahve"], ["SB=F", "Şeker"], ["CC=F", "Kakao"], ["CT=F", "Pamuk"], ["LE=F", "Canlı Sığır"]]},
+        {"name": "Endeks ve Faiz Vadelileri", "symbols": [["ES=F", "S&P 500 E-mini"], ["NQ=F", "Nasdaq 100 E-mini"], ["YM=F", "Dow E-mini"], ["RTY=F", "Russell 2000 E-mini"], ["ZN=F", "ABD 10Y T-Note"], ["ZB=F", "ABD T-Bond"], ["DX-Y.NYB", "Dolar Endeksi (DXY)"]]}
+      ]
+    }
+  },
+
+  "fx_currencies": ["USD", "EUR", "GBP", "JPY", "CHF", "CNY", "TRY", "AUD", "CAD"],
+
+  "crypto": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT", "DOGEUSDT", "ADAUSDT", "AVAXUSDT", "LINKUSDT", "TRXUSDT", "DOTUSDT", "LTCUSDT", "TONUSDT", "SUIUSDT", "NEARUSDT", "PEPEUSDT"],
+
+  "watchlists": {
+    "ANA": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AVGO", "JPM", "V", "LLY", "XOM", "BRK-B", "UNH", "COST"],
+    "BIST": ["THYAO.IS", "ASELS.IS", "GARAN.IS", "AKBNK.IS", "ISCTR.IS", "YKBNK.IS", "BIMAS.IS", "KCHOL.IS", "SAHOL.IS", "TUPRS.IS", "EREGL.IS", "FROTO.IS", "SISE.IS", "PGSUS.IS", "TCELL.IS"],
+    "ETF": ["SPY", "QQQ", "IWM", "EFA", "EEM", "TUR", "FXI", "EWZ", "TLT", "IEF", "HYG", "LQD", "GLD", "SLV", "USO"],
+    "MAKRO": ["^GSPC", "^TNX", "^IRX", "DX-Y.NYB", "EURUSD=X", "USDTRY=X", "EURTRY=X", "GC=F", "BZ=F", "HG=F", "BTC-USD", "^VIX"]
+  },
+
+  "eco_series": [
+    {"id": "DFF", "title": "Fed fonlama faizi (efektif)", "unit": "%"},
+    {"id": "T10Y2Y", "title": "10Y – 2Y getiri farkı", "unit": "%"},
+    {"id": "T10Y3M", "title": "10Y – 3A getiri farkı", "unit": "%"},
+    {"id": "CPIAUCSL", "title": "ABD TÜFE (yıllık)", "unit": "%", "transform": "yoy"},
+    {"id": "CPILFESL", "title": "ABD çekirdek TÜFE (yıllık)", "unit": "%", "transform": "yoy"},
+    {"id": "PCEPILFE", "title": "Çekirdek PCE (yıllık)", "unit": "%", "transform": "yoy"},
+    {"id": "UNRATE", "title": "ABD işsizlik oranı", "unit": "%"},
+    {"id": "PAYEMS", "title": "Tarım dışı istihdam (aylık değişim)", "unit": "bin", "transform": "diff"},
+    {"id": "GDPC1", "title": "ABD reel GSYH (yıllıklandırılmış çeyreklik)", "unit": "%", "transform": "saar"},
+    {"id": "T5YIFR", "title": "5y5y enflasyon beklentisi", "unit": "%"},
+    {"id": "BAMLH0A0HYM2", "title": "Yüksek getirili tahvil spread'i", "unit": "%"},
+    {"id": "VIXCLS", "title": "VIX", "unit": ""},
+    {"id": "DTWEXBGS", "title": "Dolar endeksi (geniş, Fed)", "unit": ""},
+    {"id": "WALCL", "title": "Fed bilançosu", "unit": "milyar $", "scale": 0.001},
+    {"id": "M2SL", "title": "M2 para arzı (yıllık)", "unit": "%", "transform": "yoy"},
+    {"id": "DCOILBRENTEU", "title": "Brent petrol (spot)", "unit": "$"}
+  ],
+
+  "news_feeds": [
+    {"name": "CNBC", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"},
+    {"name": "CNBC Piyasalar", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"},
+    {"name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"},
+    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex"},
+    {"name": "Google Haberler İş", "url": "https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"},
+    {"name": "Fed", "url": "https://www.federalreserve.gov/feeds/press_all.xml"},
+    {"name": "ECB", "url": "https://www.ecb.europa.eu/rss/press.html"},
+    {"name": "SEC 8-K", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&start=0&count=40&output=atom"},
+    {"name": "AA Ekonomi", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"},
+    {"name": "Bloomberg HT", "url": "https://www.bloomberght.com/rss"}
+  ]
+}

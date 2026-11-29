@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pusula Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css?v=7">
+</head>
+<body>
+<header id="top">
+  <div class="brand" title="Pusula Terminal"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4.5l2.6 7.5L12 19.5 9.4 12z" fill="currentColor"/></svg><span>PUSULA</span></div>
+  <div id="cmdwrap">
+    <span class="prompt">›</span>
+    <input id="cmd" autocomplete="off" spellcheck="false" aria-label="Komut satırı"
+           placeholder="Komut: AAPL DES  ·  THYAO.IS G  ·  WEI  ·  QM  ·  N  ·  GC  ·  HELP">
+    <span class="go">GO ⏎</span>
+    <div id="ac" hidden></div>
+  </div>
+  <button id="gear" title="Tasarım ve ayarlar (AYAR)" aria-label="Tasarım ve ayarlar">⚙</button>
+  <div id="clocks"></div>
+</header>
+<div id="tape"></div>
+<main id="ws"></main>
+<footer id="status">
+  <div id="st-left"></div>
+  <div id="st-mid"></div>
+  <div id="st-right"></div>
+</footer>
+<div id="toasts"></div>
+<script src="/static/vendor/lightweight-charts.standalone.production.js"></script>
+<script src="/static/vendor/modern-screenshot.js"></script>
+<script src="/static/app.js?v=7"></script>
+</body>
+</html>

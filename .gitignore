@@ -1,0 +1,13 @@
+# Python ortamı ve önbellekler
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+
+# Kişisel veriler: izleme listeleri, pencere düzeni, tema, makrolar, not ayarları
+data/state.json
+data/cache/
+config.backup.json
+
+# macOS
+.DS_Store
